@@ -1,1 +1,3 @@
-# vigil-sample-good: a hardened sample repository for testing the platform's GitHub checks
+# vigil-sample-good
+
+A hardened sample: reviewed changes only.
